@@ -4,11 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <img src="assets/images/rescue-logo_c.png"
-      alt="Twin Cities Animal Rescue logo" width="160">
+    <a href="index.html">
+      <img src="assets/images/rescue-logo_c.png"
+        alt="Twin Cities Animal Rescue home" width="160">
+    </a>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -28,59 +31,63 @@
         This is a practice form, so please use sample information only.</p>
 
       <form action="contact.html" method="get">
-        <fieldset>
-          <legend>Contact Information</legend>
-          <p>
-            <label for="name">Full name (required)</label><br>
-            <input type="text" id="name" name="name"
-              minlength="2" required>
-          </p>
-          <p>
-            <label for="email">Email (required)</label><br>
-            <input type="email" id="email" name="email" required>
-          </p>
-        </fieldset>
+        <div class="form-row">
+          <fieldset>
+            <legend>Contact Information</legend>
+            <p>
+              <label for="name">Full name (required)</label><br>
+              <input type="text" id="name" name="name"
+                minlength="2" required>
+            </p>
+            <p>
+              <label for="email">Email (required)</label><br>
+              <input type="email" id="email" name="email" required>
+            </p>
+          </fieldset>
 
-        <fieldset>
-          <legend>Your Interest</legend>
-          <p>
-            <label for="interest">Interest type (required)</label><br>
-            <select id="interest" name="interest" required>
-              <option value="">Choose an option</option>
-              <option value="volunteer">Volunteer</option>
-              <option value="foster">Foster</option>
-              <option value="adoption">Adoption information</option>
-            </select>
-          </p>
-          <p>
-            <label for="availability">Availability (required)</label><br>
-            <input type="text" id="availability" name="availability"
-              placeholder="Weekdays or weekends" required>
-          </p>
-          <p>
-            <label for="experience">Experience with pets (required)</label><br>
-            <textarea id="experience" name="experience"
-              rows="3" cols="26" required></textarea>
-          </p>
-          <p>
-            <label for="message">Short message (required)</label><br>
-            <textarea id="message" name="message" rows="4"
-              cols="26" maxlength="400" required></textarea>
-          </p>
-        </fieldset>
+          <fieldset>
+            <legend>Your Interest</legend>
+            <p>
+              <label for="interest">Interest type (required)</label><br>
+              <select id="interest" name="interest" required>
+                <option value="">Choose an option</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="foster">Foster</option>
+                <option value="adoption">Adoption information</option>
+              </select>
+            </p>
+            <p>
+              <label for="availability">Availability (required)</label><br>
+              <input type="text" id="availability" name="availability"
+                placeholder="Weekdays or weekends" required>
+            </p>
+            <p>
+              <label for="experience">Experience with pets (required)</label><br>
+              <textarea id="experience" name="experience"
+                rows="3" cols="26" required></textarea>
+            </p>
+            <p>
+              <label for="message">Short message (required)</label><br>
+              <textarea id="message" name="message" rows="4"
+                cols="26" maxlength="400" required></textarea>
+            </p>
+          </fieldset>
+        </div>
         <p><button type="submit">Submit Interest</button></p>
       </form>
     </section>
 
-    <section>
-      <h2>Service Area</h2>
-      <p>Minneapolis, Saint Paul and nearby communities in Minnesota.</p>
-    </section>
+    <div class="section-row">
+      <section>
+        <h2>Service Area</h2>
+        <p>Minneapolis, Saint Paul and nearby communities in Minnesota.</p>
+      </section>
 
-    <section>
-      <h2>Office Hours</h2>
-      <p>Example hours: Monday through Friday, 9 AM to 5 PM.</p>
-    </section>
+      <section>
+        <h2>Office Hours</h2>
+        <p>Example hours: Monday through Friday, 9 AM to 5 PM.</p>
+      </section>
+    </div>
   </main>
 
   <footer>

@@ -4,11 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <img src="assets/images/rescue-logo_c.png"
-      alt="Twin Cities Animal Rescue logo" width="160">
+    <a href="index.html">
+      <img src="assets/images/rescue-logo_c.png"
+        alt="Twin Cities Animal Rescue home" width="160">
+    </a>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -24,19 +27,23 @@
 
     <section>
       <h2>Adoption</h2>
-      <img src="assets/images/rescue-pet_c.png"
-        alt="A small brown guinea pig with a white stripe on its face"
-        width="240" height="240">
-      <p>Our goal is to find the right home for each animal.</p>
-      <ol>
-        <li>Learn about the pets available for adoption.</li>
-        <li>Ask the rescue for an adoption application.</li>
-        <li>Meet the pet and talk with the adoption team.</li>
-        <li>Prepare your home and welcome your new pet.</li>
-      </ol>
+      <div class="photo-row">
+        <img src="assets/images/rescue-pet_c.png"
+          alt="A small brown guinea pig with a white stripe on its face"
+          width="240" height="240">
+        <div>
+          <p>Our goal is to find the right home for each animal.</p>
+          <ol>
+            <li>Learn about the pets available for adoption.</li>
+            <li>Ask the rescue for an adoption application.</li>
+            <li>Meet the pet and talk with the adoption team.</li>
+            <li>Prepare your home and welcome your new pet.</li>
+          </ol>
+        </div>
+      </div>
 
       <h3>Pet Spotlight</h3>
-      <figure>
+      <figure class="photo-row">
         <img src="assets/images/rescue-pet-spotlight_c.png"
           alt="A brown tabby cat with green eyes and dark stripes"
           width="240" height="240">
@@ -52,15 +59,19 @@
 
     <section>
       <h2>Volunteer Opportunities</h2>
-      <img src="assets/images/rescue-volunteer_c.png"
-        alt="A volunteer holding the paw of a brown dog"
-        width="240" height="240">
-      <ul>
-        <li>Animal care: Help feed, walk and care for pets.</li>
-        <li>Events: Help set up and welcome visitors at adoption events.</li>
-        <li>Community outreach: Share information about the rescue.</li>
-      </ul>
-      <p><a href="contact.html">Sign up to learn about helping</a>.</p>
+      <div class="photo-row">
+        <img src="assets/images/rescue-volunteer_c.png"
+          alt="A volunteer holding the paw of a brown dog"
+          width="240" height="240">
+        <div>
+          <ul>
+            <li>Animal care: Help feed, walk and care for pets.</li>
+            <li>Events: Help set up and welcome visitors at adoption events.</li>
+            <li>Community outreach: Share information about the rescue.</li>
+          </ul>
+          <p><a class="button" href="contact.html">Sign up to learn about helping</a></p>
+        </div>
+      </div>
     </section>
   </main>
 

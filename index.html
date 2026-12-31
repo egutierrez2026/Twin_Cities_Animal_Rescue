@@ -4,11 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <img src="assets/images/rescue-logo_c.png"
-      alt="Twin Cities Animal Rescue logo" width="160">
+    <a href="index.html">
+      <img src="assets/images/rescue-logo_c.png"
+        alt="Twin Cities Animal Rescue home" width="160">
+    </a>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -20,12 +23,14 @@
   </header>
 
   <main>
-    <h1>Welcome to Twin Cities Animal Rescue</h1>
-
-    <section>
-      <h2>Our Mission</h2>
-      <p>We help animals in need find safe and loving homes. We work with
-        volunteers and foster families to give pets a second chance.</p>
+    <section class="mission">
+      <div class="mission-text">
+        <h1>Welcome to Twin Cities Animal Rescue</h1>
+        <h2>Our Mission</h2>
+        <p>We help animals in need find safe and loving homes. We work with
+          volunteers and foster families to give pets a second chance.</p>
+        <a class="button" href="contact.html">Get involved</a>
+      </div>
       <picture>
         <source media="(min-width: 800px)"
           srcset="assets/images/rescue-feature-large_c.png"
@@ -36,27 +41,29 @@
       </picture>
     </section>
 
-    <section>
-      <h2>Our Impact</h2>
-      <p>Example annual statistics:</p>
-      <ul>
-        <li>150 pets adopted</li>
-        <li>40 foster homes</li>
-        <li>60 volunteers</li>
-      </ul>
-    </section>
+    <div class="section-row">
+      <section class="impact">
+        <h2>Our Impact</h2>
+        <p>Example annual statistics:</p>
+        <ul>
+          <li><strong>150</strong> pets adopted</li>
+          <li><strong>40</strong> foster homes</li>
+          <li><strong>60</strong> volunteers</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>How You Can Help</h2>
-      <ul>
-        <li>Adopt a pet and give it a new home.</li>
-        <li>Foster an animal while it waits for adoption.</li>
-        <li>Volunteer at events or help care for animals.</li>
-        <li>Donate supplies or support the rescue.</li>
-      </ul>
-      <p><a href="services.html">Learn about our programs</a> or
-        <a href="contact.html">tell us how you would like to help</a>.</p>
-    </section>
+      <section>
+        <h2>How You Can Help</h2>
+        <ul>
+          <li>Adopt a pet and give it a new home.</li>
+          <li>Foster an animal while it waits for adoption.</li>
+          <li>Volunteer at events or help care for animals.</li>
+          <li>Donate supplies or support the rescue.</li>
+        </ul>
+        <p><a href="services.html">Learn about our programs</a> or
+          <a href="contact.html">tell us how you would like to help</a>.</p>
+      </section>
+    </div>
   </main>
 
   <footer>
